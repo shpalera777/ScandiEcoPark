@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://scandiecopark.vercel.app/sitemap.xml
